@@ -20,9 +20,9 @@
     <label_UntilThisKeyPressed>Энэ товчлуурыг дартал давтах</label_UntilThisKeyPressed>
     <label_UntilKeyPressed>Товчлуур дартал давтах</label_UntilKeyPressed>
     <label_UntilKeyReleased>Товчлуур суллатал давтах</label_UntilKeyReleased>
-    <label_InsertEvent>Үйлдэл оруулах</label_InsertEvent>
-    <label_AutoDelay>Автоматаар саатал оруулах</label_AutoDelay>
-    <label_DefaultDelay>Үндсэн саатлын хугацаа</label_DefaultDelay>
+    <label_InsertEvent>Үйлдэл нэмэх</label_InsertEvent>
+    <label_AutoDelay>Саатлыг автоматаар нэмэх</label_AutoDelay>
+    <label_DefaultDelay>Үндсэн саатал</label_DefaultDelay>
     <label_KeyList>Товчлуурын жагсаалт</label_KeyList>
     <label_MacroList>Макроны жагсаалт</label_MacroList>
     <label_MovingCloseLight>Хөдөлгөхөд гэрэл унтраах</label_MovingCloseLight>
@@ -36,8 +36,8 @@
     <label_LightSpeed>Хурд</label_LightSpeed>
     <label_LightBrightness>Тодрол</label_LightBrightness>
     <label_LightMode>Гэрлийн горим</label_LightMode>
-    <customRecordMacro1_start>Бичиж эхлэх</customRecordMacro1_start>
-    <customRecordMacro1_stop>Бичихийг зогсоох</customRecordMacro1_stop>
+    <customRecordMacro1_start>Бичлэг эхлэх</customRecordMacro1_start>
+    <customRecordMacro1_stop>Бичлэг зогсоох</customRecordMacro1_stop>
     <customButton_Export>Гаргах</customButton_Export>
     <customButton_Import>Оруулах</customButton_Import>
     <customButton_Reset>Сэргээх</customButton_Reset>
@@ -119,36 +119,36 @@
   </Setting>
   <Dialog>
     <Macro>Макро</Macro>
-    <NoResources>Нөөц файл олдсонгүй</NoResources>
-    <ErrorDriveConfig>Драйверын тохиргоо алдаатай эсвэл байхгүй байна</ErrorDriveConfig>
+    <NoResources>Хэрэгтэй файл алга байна</NoResources>
+    <ErrorDriveConfig>Драйверын тохиргооны файл алдаатай эсвэл алга байна</ErrorDriveConfig>
     <ProgramRuning>Программ аль хэдийн ажиллаж байна</ProgramRuning>
-    <DeviceConnecting>Түр хүлээнэ үү, шинэчлэлт хийгдэж байна</DeviceConnecting>
-    <ConnectTimeout>Хугацаа хэтэрлээ, хулганаа хөдөлгөнө үү</ConnectTimeout>
-    <NoDevice>Ажиллуулах боломжтой төхөөрөмж олдсонгүй</NoDevice>
-    <MaxComboKey>Товчлуурын хослолд хамгийн ихдээ гурван товчлуур байж болно</MaxComboKey>
-    <ErrorMacroFile>Оруулж буй файл алдаатай байна</ErrorMacroFile>
+    <DeviceConnecting>Түр хүлээнэ үү, шинэчилж байна</DeviceConnecting>
+    <ConnectTimeout>Хугацаа дууслаа, хулганаа хөдөлгөнө үү</ConnectTimeout>
+    <NoDevice>Тохируулах төхөөрөмж олдсонгүй</NoDevice>
+    <MaxComboKey>Нэг хослолд хамгийн ихдээ гурван товчлуур орно</MaxComboKey>
+    <ErrorMacroFile>Оруулах гэсэн файл алдаатай байна</ErrorMacroFile>
     <CreateMacro>Эхлээд шинэ макро үүсгэнэ үү</CreateMacro>
-    <SameMacro>Энэ макроны нэр аль хэдийн ашиглагдсан байна</SameMacro>
+    <SameMacro>Ийм нэртэй макро байна</SameMacro>
     <EditMacroName>Макроны нэрийг оруулна уу</EditMacroName>
     <SelectMacro>Макро сонгоно уу</SelectMacro>
-    <StopMacro>Эхлээд макро бичихийг зогсооно уу</StopMacro>
+    <StopMacro>Эхлээд макро бичлэгээ зогсооно уу</StopMacro>
     <InsertKey>Товчлуур оруулна уу</InsertKey>
-    <Delete>Устгахдаа итгэлтэй байна уу?</Delete>
-    <MaxMacroKey>Макро товчлуурын тоо дээд хэмжээндээ хүрлээ</MaxMacroKey>
+    <Delete>Үнэхээр устгах уу?</Delete>
+    <MaxMacroKey>Макрод дахиж товчлуур нэмэх боломжгүй</MaxMacroKey>
     <InsertDelay>Саатлын хугацааг оруулна уу (мс)</InsertDelay>
-    <FireKeyTimes>Тоо (0-3)</FireKeyTimes>
-    <FireKeyInterval>Хугацааны зай (10-255)</FireKeyInterval>
+    <FireKeyTimes>Давтах тоо (0-3)</FireKeyTimes>
+    <FireKeyInterval>Завсар (10-255)</FireKeyInterval>
     <InputComboKey>Товчлуурыг дарна уу</InputComboKey>
     <FireKeyTips>Давтах тоог 0 болговол товчийг дарж байх үед давтаж, суллахад зогсоно.</FireKeyTips>
-    <ReserveLeftKey>Зүүн товчийг заавал үлдээх ёстой</ReserveLeftKey>
-    <DebounceTips>Анхаар: Саатлыг багасгавал давхар товшилт үүсэж болно. Хэрэв давхар товшилт гарвал давхар товшихгүй болтол саатлыг нэмнэ үү</DebounceTips>
+    <ReserveLeftKey>Зүүн товчийг заавал үлдээнэ</ReserveLeftKey>
+    <DebounceTips>Анхаар: Debounce хугацааг багасгавал нэг дарахад хоёр товшиж магадгүй. Тэгвэл хоёр товшихоо болих хүртэл хугацааг нэмнэ үү</DebounceTips>
     <ConfigSelect>Тохиргоо солих боломжгүй</ConfigSelect>
-    <ResetConfig>Тохиргоог анхны төлөвт нь буцаах уу?</ResetConfig>
+    <ResetConfig>Тохиргоог анхны байдалд нь буцаах уу?</ResetConfig>
     <ImportConfig>Түр хүлээнэ үү, тохиргоог оруулж байна</ImportConfig>
-    <ErrorConfig>Тохиргоо оруулахад алдаа гарлаа</ErrorConfig>
-    <ErrorDevice>Оруулж буй тохиргоо энэ төхөөрөмжид тохирохгүй байна</ErrorDevice>
-    <MultiOnline>Хэрэв ижил төхөөрөмж олон байвал ашиглах шаардлагатайг нь үлдээнэ үү</MultiOnline>
-    <EnterPair>Дахин хослуулах шаардлагатай юу?</EnterPair>
+    <ErrorConfig>Тохиргоо оруулж чадсангүй</ErrorConfig>
+    <ErrorDevice>Оруулах гэсэн тохиргоо энэ төхөөрөмжид тохирохгүй</ErrorDevice>
+    <MultiOnline>Ижил төхөөрөмж хэд хэд байвал тохируулах гэж байгаагаа л холбоотой үлдээнэ үү</MultiOnline>
+    <EnterPair>Дахин хослуулах уу?</EnterPair>
     <Offline>Төхөөрөмж холбогдоогүй байна, хулганаа хөдөлгөнө үү</Offline>
     <NewDeviceOnline>Шинэ төхөөрөмж холбогдлоо</NewDeviceOnline>
     <LeftShift>Зүүн Shift</LeftShift>
@@ -160,13 +160,13 @@
     <SelectDeviceFirst>Төхөөрөмж сонгоно уу</SelectDeviceFirst>
     <SelectDevice>Төхөөрөмж сонгох</SelectDevice>
     <StartPair>Хослуулж эхлэх (Space)</StartPair>
-    <PairTips>Хулганы зүүн, баруун, дунд товчийг зэрэг дарахад шар гэрэл анивчиж хослуулалт эхэлснийг илтгэнэ. Дараа нь Space дарах эсвэл “Хослуулж эхлэх” товчийг дарвал драйвер хослуулах горимд орно.</PairTips>
-    <MultiPairDevice>Нэгээс олон хүлээн авагч илэрлээ. Хослуулах гэж буй хүлээн авагчаа л үлдээнэ үү</MultiPairDevice>
-    <NoPairDevice>Хүлээн авагч илрээгүй байна. Хүлээн авагчаа залгасан эсэхээ шалгана уу</NoPairDevice>
-    <CantPair>Хослуулахын тулд утасгүй горимд байх шаардлагатай</CantPair>
-    <OnlyWired>Хулганыг зөвхөн утастай горимд шинэчлэх боломжтой</OnlyWired>
+    <PairTips>Хулганы зүүн, баруун, дунд товчийг зэрэг дарна. Шар гэрэл анивчвал хослуулахад бэлэн болсон гэсэн үг. Дараа нь Space эсвэл “Хослуулж эхлэх” товчийг дарвал хослуулж эхэлнэ.</PairTips>
+    <MultiPairDevice>Нэгээс олон хүлээн авагч залгаатай байна. Хослуулах хүлээн авагчаа л үлдээнэ үү</MultiPairDevice>
+    <NoPairDevice>Хүлээн авагч олдсонгүй. Залгасан эсэхээ шалгана уу</NoPairDevice>
+    <CantPair>Хослуулахын тулд утасгүй горимд шилжүүлнэ үү</CantPair>
+    <OnlyWired>Хулганыг зөвхөн кабелиар холбосон үед шинэчилнэ</OnlyWired>
     <DevicePairing>Хослуулж байна</DevicePairing>
-    <PairSuccess>Амжилттай хослуулав</PairSuccess>
+    <PairSuccess>Хослуулж дууслаа</PairSuccess>
     <PairFail>Хослуулж чадсангүй</PairFail>
     <PairRetry>Дахин оролдох</PairRetry>
     <PairingTool>Хослуулах хэрэгсэл</PairingTool>
@@ -174,31 +174,31 @@
     <CheckingUpdate>Шалгаж байна</CheckingUpdate>
     <LatestVersion>Хамгийн сүүлийн хувилбар</LatestVersion>
     <Updating>Шинэчилж байна</Updating>
-    <UpdateSuccess>Амжилттай шинэчлэв</UpdateSuccess>
+    <UpdateSuccess>Шинэчилж дууслаа</UpdateSuccess>
     <UpdateFail>Шинэчилж чадсангүй</UpdateFail>
-    <UpdatingDontMove>Төхөөрөмж шинэчлэгдэж байна, салгаж болохгүй</UpdatingDontMove>
-    <ConnectDevice>Тоглоомын төхөөрөмжөө холбоно уу</ConnectDevice>
-    <RepairDevice>Эхлээд амжилтгүй болсон төхөөрөмжийг шинэчилнэ үү (Enter дарах эсвэл анхааруулах тэмдэг дээр дарна)</RepairDevice>
+    <UpdatingDontMove>Төхөөрөмжийг шинэчилж байна. Салгаж болохгүй</UpdatingDontMove>
+    <ConnectDevice>Төхөөрөмжөө холбоно уу</ConnectDevice>
+    <RepairDevice>Эхлээд шинэчлэгдэж чадаагүй төхөөрөмжөө шинэчилнэ үү (Enter эсвэл анхааруулах тэмдэг дээр дарна)</RepairDevice>
     <AdvancedSetting>Нэмэлт тохиргоо</AdvancedSetting>
     <PowerBetterMode>Хол зайн горим</PowerBetterMode>
-    <CantSet>Тохируулахын тулд утасгүй горимд байх шаардлагатай</CantSet>
-    <PowerModeSelectTips>Хол зайн горимд холбооны зай нэмэгдэж, саад тэсвэрлэх чадвар сайжирна. Харин тэжээлийн зарцуулалт нэмэгдэж, ажиллах хугацаа багасна</PowerModeSelectTips>
+    <CantSet>Тохируулахын тулд утасгүй горимд шилжүүлнэ үү</CantSet>
+    <PowerModeSelectTips>Хол зайн горимд илүү холоос ажиллаж, саад багатай болно. Гэхдээ цэнэг хурдан дуусна</PowerModeSelectTips>
     <MousepadSurfaceCal>Хулганы дэвсгэрийн калибрац</MousepadSurfaceCal>
     <ManualCal>Гараар</ManualCal>
-    <NonsupCal>Энэ сенсор гарын калибрацыг дэмждэггүй</NonsupCal>
-    <MousepadSurfaceCalTips>Хулгана болон дэвсгэрт тань хамгийн тохиромжтой утгыг олж, хөдөлгөөний нарийвчлалыг сайжруулна</MousepadSurfaceCalTips>
+    <NonsupCal>Энэ сенсорт гараар калибрац хийх боломжгүй</NonsupCal>
+    <MousepadSurfaceCalTips>Хулгана, дэвсгэрт тань хамгийн сайн таарах тохиргоог олж, хөдөлгөөнийг илүү нарийн болгоно</MousepadSurfaceCalTips>
     <WinSystemMouse>Windows хулганы тохиргоо</WinSystemMouse>
     <StartCal>“Эхлэх” товчийг дараад хулганаа сумны чиглэлд хөдөлгөнө үү.</StartCal>
-    <BeingCal>Калибрац хийгдэж байна! Дуустал хулганаа үргэлжлүүлэн хөдөлгөнө үү</BeingCal>
-    <CalPass>Калибрац амжилттай</CalPass>
-    <CalFail>Калибрац амжилтгүй</CalFail>
+    <BeingCal>Калибрац хийж байна! Дуустал хулганаа хөдөлгөсөөр байна уу</BeingCal>
+    <CalPass>Калибрац дууслаа</CalPass>
+    <CalFail>Калибрац болсонгүй</CalFail>
     <Start>Эхлэх</Start>
     <Back>Буцах</Back>
     <Retry>Дахин оролдох</Retry>
-    <DongleLED>Хүлээн авагч дээрх LED-ийн харуулах мэдээллийг тохируулах：</DongleLED>
+    <DongleLED>Хүлээн авагчийн гэрэл юу харуулахыг сонгоно уу:</DongleLED>
     <ConnectionState>Холболтын төлөв ба Polling Rate (хулгана холбогдсон үед). Улаан (125Hz), Цэнхэр (250Hz), Шар (500Hz), Улбар шар (1000Hz), Нил ягаан (2000Hz), Ногоон (4000Hz).</ConnectionState>
-    <BatteryState>Цэнэгийн төлөв (хулганы одоогийн цэнэгээр). Ногоон (100%), Шар (66%), Улбар шар (33%), Улаан (0%)</BatteryState>
-    <OnlyBattery>Зөвхөн цэнэгийн анхааруулга (гэрэл унтраалттай байж, цэнэг дуусах үед л улаанаар анивчина)</OnlyBattery>
+    <BatteryState>Хулганы цэнэг. Ногоон (100%), Шар (66%), Улбар шар (33%), Улаан (0%)</BatteryState>
+    <OnlyBattery>Зөвхөн цэнэг дуусах үед (бусад үед гэрэл асахгүй, цэнэг багасахад улаанаар анивчина)</OnlyBattery>
     <Language>Хэл</Language>
     <DeviceInfo>Төхөөрөмжийн мэдээлэл</DeviceInfo>
     <Other>Бусад</Other>
@@ -207,20 +207,20 @@
     <OfflineTips1>Хулгана холбогдоогүй бол эхлээд хөдөлгөнө үү</OfflineTips1>
     <OfflineTips2>Хослуулаагүй бол зураг дээр дарж хослуулах горимд орно уу</OfflineTips2>
     <OfflineTips3>Хослуулаагүй бол Space дарж хослуулах горимд орно уу</OfflineTips3>
-    <DefaultDelayMin>Үндсэн саатал 10-аас багагүй байна</DefaultDelayMin>
-    <DevNewVerTips>Хулгана болон хүлээн авагчийг хамт хамгийн сүүлийн фирмвэр рүү шинэчилнэ үү. Бүгд амжилттай шинэчлэгдсэний дараа хослуулж ашиглана уу!</DevNewVerTips>
-    <DongleIsNewTips>Хулганы шинэ фирмвэр олдлоо, утастай горимд шинэчилнэ үү!</DongleIsNewTips>
-    <MouseIsNewTips>Хүлээн авагчийн шинэ фирмвэр олдлоо, одоо шинэчлэх үү?</MouseIsNewTips>
-    <FirmwareNewTips>Шинэ фирмвэр олдлоо, шинэчилнэ үү!</FirmwareNewTips>
-    <DontShowAgain>Дараа дахин харуулахгүй</DontShowAgain>
-    <EnterUse>Ашиглаж эхлэхийн тулд зураг дээр дарна уу</EnterUse>
+    <DefaultDelayMin>Үндсэн саатал 10-аас бага байж болохгүй</DefaultDelayMin>
+    <DevNewVerTips>Хулгана, хүлээн авагч хоёрынхоо фирмвэрийг хамт шинэчилнэ үү. Дууссаны дараа хослуулж байж ашиглана!</DevNewVerTips>
+    <DongleIsNewTips>Хулганы шинэ фирмвэр гарсан байна. Кабелиар холбоод шинэчилнэ үү!</DongleIsNewTips>
+    <MouseIsNewTips>Хүлээн авагчийн шинэ фирмвэр гарсан байна. Одоо шинэчлэх үү?</MouseIsNewTips>
+    <FirmwareNewTips>Шинэ фирмвэр гарсан байна. Шинэчилнэ үү!</FirmwareNewTips>
+    <DontShowAgain>Дахиж харуулахгүй</DontShowAgain>
+    <EnterUse>Зураг дээр дарж эхэлнэ үү</EnterUse>
     <ReturnHomePage>Нүүр хуудас руу буцах</ReturnHomePage>
     <MotionSyncDes>Motion Sync</MotionSyncDes>
     <FixLineDes>Angle Snapping</FixLineDes>
     <RippleDes>Ripple Control</RippleDes>
-    <LODDes>Өргөх мэдрэх тохиргоо</LODDes>
-    <ModeSelectDes> LP: бага тэжээлийн горим; HP: өндөр хүчин чадлын горим; corded: утастай тоглоомын горим</ModeSelectDes>
-    <FullPerformanceDes>Сенсорын LED тод асч, сенсор дээд хүчин чадлаараа ажиллана</FullPerformanceDes>
+    <LODDes>Хулгана өргөхөд мэдрэх өндөр</LODDes>
+    <ModeSelectDes> LP: цэнэг хэмнэх горим; HP: өндөр хүчин чадлын горим; corded: кабелиар тоглох горим</ModeSelectDes>
+    <FullPerformanceDes>Сенсорын гэрэл тод асаж, сенсор дээд хүчин чадлаараа ажиллана</FullPerformanceDes>
   </Dialog>
   <KeyFunction>
     <name>Зүүн товч</name>
@@ -229,8 +229,8 @@
     <name>Буцах</name>
     <name>Урагш</name>
     <name>Polling Rate солих</name>
-    <name>Галын товч</name>
-    <name>Хослол товчлуур</name>
+    <name>Буудах товч</name>
+    <name>Товчлуурын хослол</name>
     <name>Идэвхгүй</name>
     <name>Дээш/доош гүйлгэх</name>
     <name>Зүүн/баруун гүйлгэх</name>
@@ -240,34 +240,34 @@
     <name>Макро</name>
   </KeyFunction>
   <SubKeyFunction>
-    <name>DPI давталт</name>
+    <name>DPI ээлжлэх</name>
     <name>DPI+</name>
     <name>DPI-</name>
     <name>Зүүн гүйлгэх</name>
     <name>Баруун гүйлгэх</name>
     <name>Дээш гүйлгэх</name>
     <name>Доош гүйлгэх</name>
-    <name>Тоглуулагч</name>
+    <name>Медиа тоглуулагч</name>
     <name>Тоглуулах/Түр зогсоох</name>
-    <name>Дараах</name>
+    <name>Дараагийн</name>
     <name>Өмнөх</name>
     <name>Зогсоох</name>
-    <name>Дуугүй</name>
+    <name>Дуу хаах</name>
     <name>Дуу +</name>
     <name>Дуу -</name>
     <name>И-мэйл</name>
-    <name>Тооцоолуур</name>
+    <name>Тооны машин</name>
     <name>Миний компьютер</name>
     <name>Нүүр хуудас</name>
     <name>Хайх</name>
-    <name>Хөтөч урагш</name>
-    <name>Хөтөч буцах</name>
+    <name>Хөтөч: урагш</name>
+    <name>Хөтөч: буцах</name>
     <name>Зогсоох</name>
-    <name>Сэргээх</name>
+    <name>Хөтөч: шинэчлэх</name>
     <name>Хавчуурга</name>
     <name>Бүх гэрлийг асаах/унтраах</name>
     <name>Гэрлийн тууз асаах/унтраах</name>
-    <name>Гэрлийн эффект дараалан солих</name>
+    <name>Гэрлийн эффект ээлжлэн солих</name>
     <name>100</name>
     <name>200</name>
     <name>300</name>
